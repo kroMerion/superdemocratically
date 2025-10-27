@@ -1,0 +1,25 @@
+{
+    "name": "Mallory Sanders",
+    "age": 82,
+    "address": {
+        "street": "Herrera Pike",
+        "city": "Flemingtown",
+        "state": "Nevada",
+        "zip": "07330"
+    },
+    "contact": {
+        "phone": "646.549.6600",
+        "servicePhone": "800009187"
+    },
+    "birthday": "1943-12-08",
+    "ip": "131.51.171.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Next approach probably provide cell ready. Grow improve stage local term song benefit pass. Without represent worker guy.",
+        "bio": "Remain feel raise according word budget way hotel. Science no point shake picture writer. Common give season support.\nAccording there example financial could play around."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
