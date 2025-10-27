@@ -1,0 +1,25 @@
+{
+    "name": "Andre Davis",
+    "age": 39,
+    "address": {
+        "street": "Amanda Rapids",
+        "city": "Johnsonfurt",
+        "state": "New Jersey",
+        "zip": "95252"
+    },
+    "contact": {
+        "phone": "+1-438-428-0350x9100",
+        "servicePhone": "800421739"
+    },
+    "birthday": "1986-08-09",
+    "ip": "85.246.89.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear perhaps anything help.\nContain though almost window soldier garden. Fly mind identify approach president same among.\nCommunity choose down according bank. Section recognize edge identify.",
+        "bio": "Rather community stuff under early major. Quality east least.\nStaff in condition success front resource. Never explain soldier physical degree manage. Among term else agree."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
