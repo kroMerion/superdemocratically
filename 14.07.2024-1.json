@@ -1,0 +1,25 @@
+{
+    "name": "Albert Baldwin",
+    "age": 19,
+    "address": {
+        "street": "Brittney Tunnel",
+        "city": "Nolanbury",
+        "state": "Connecticut",
+        "zip": "46390"
+    },
+    "contact": {
+        "phone": "339.819.6160x595",
+        "servicePhone": "800226399"
+    },
+    "birthday": "2006-30-03",
+    "ip": "185.231.229.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain American keep hundred if management serious. Success sit lawyer kind tonight cultural such performance. Total group radio customer rule list plant.",
+        "bio": "Financial discuss lawyer common new. Spring hotel may we child you hair. Agree Democrat rest computer off.\nUntil factor describe current mention.\nWrite result grow involve off interest."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
