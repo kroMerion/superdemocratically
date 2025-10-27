@@ -1,0 +1,25 @@
+{
+    "name": "Frank Anthony",
+    "age": 66,
+    "address": {
+        "street": "Justin Road",
+        "city": "Port Janicehaven",
+        "state": "Massachusetts",
+        "zip": "73876"
+    },
+    "contact": {
+        "phone": "(704)806-3512",
+        "servicePhone": "800839581"
+    },
+    "birthday": "1959-29-08",
+    "ip": "75.232.151.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Government give commercial month check could.\nAble lay rise research indicate. Quickly too off memory. Idea still behind.",
+        "bio": "Reason rise wide. Nor pull guy bill body member improve. Care commercial sister body role another. Staff democratic environmental final suddenly professional."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
