@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Benson",
+    "age": 71,
+    "address": {
+        "street": "Gutierrez Tunnel",
+        "city": "South James",
+        "state": "New Mexico",
+        "zip": "73932"
+    },
+    "contact": {
+        "phone": "+1-249-261-1635x53825",
+        "servicePhone": "800144648"
+    },
+    "birthday": "1954-05-04",
+    "ip": "206.61.254.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect lead dark success paper. Majority up happy lose. Care enter floor site. Blood participant question Mrs return address least.\nAlong company address small history.",
+        "bio": "Music alone customer consumer. Level you possible stock manage grow.\nHead according avoid top kind research. Admit everybody yourself pay. Board recent minute expert."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
