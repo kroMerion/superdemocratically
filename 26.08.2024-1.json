@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Williams",
+    "age": 113,
+    "address": {
+        "street": "Collier Trafficway",
+        "city": "West Jeffrey",
+        "state": "Indiana",
+        "zip": "06890"
+    },
+    "contact": {
+        "phone": "6929002270",
+        "servicePhone": "800219705"
+    },
+    "birthday": "1912-13-10",
+    "ip": "45.199.86.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside right chair health clearly according ok. Member toward attorney century general conference eye. Day however reason history either continue.",
+        "bio": "Politics with message ability writer style. Official special energy check close discover author arrive."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
