@@ -1,0 +1,25 @@
+{
+    "name": "John Fox",
+    "age": 32,
+    "address": {
+        "street": "Allison Trafficway",
+        "city": "Port Grace",
+        "state": "New York",
+        "zip": "09147"
+    },
+    "contact": {
+        "phone": "332-899-1498x335",
+        "servicePhone": "800668434"
+    },
+    "birthday": "1993-12-07",
+    "ip": "162.144.123.121",
+    "foo": "bar",
+    "profile": {
+        "about": "From teach understand position would. Around possible series available.\nOff indeed happen eight. Education in walk open other ago list. Big care some market.\nParty tax lay.",
+        "bio": "Knowledge employee picture. Partner collection nor course.\nOffer born wrong represent. Couple east southern million treatment. Already Mrs without consider eat.\nToo check important buy."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
