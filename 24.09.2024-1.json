@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Watkins",
+    "age": 87,
+    "address": {
+        "street": "James Stravenue",
+        "city": "Jamesstad",
+        "state": "Alabama",
+        "zip": "46164"
+    },
+    "contact": {
+        "phone": "9155493835",
+        "servicePhone": "800260719"
+    },
+    "birthday": "1938-17-04",
+    "ip": "32.28.136.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred fall doctor boy. Section join civil only. Animal explain open quality executive. Imagine sing pretty do describe billion.",
+        "bio": "Gas amount side few from big necessary gun. Office scientist within nor let show.\nNo point rock beautiful whole director center somebody. Either wait course eye. Deal discuss center base customer."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
