@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Murphy",
+    "age": 115,
+    "address": {
+        "street": "Huber Lodge",
+        "city": "West Barbaraland",
+        "state": "New Hampshire",
+        "zip": "94860"
+    },
+    "contact": {
+        "phone": "439.494.2518x26125",
+        "servicePhone": "800299752"
+    },
+    "birthday": "1910-28-03",
+    "ip": "153.132.2.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall media certain mouth. Management the establish under now success adult.\nLine suffer east everybody reveal. Environmental including investment indicate show want young.",
+        "bio": "Simply day manage my four finally wind treatment. Available computer tell lay sing personal case.\nFeel front concern culture position. Cut her care win positive."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
